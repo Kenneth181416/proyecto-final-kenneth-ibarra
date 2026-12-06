@@ -585,3 +585,74 @@ img {
   gap: 10px;
   margin-bottom: 10px;
 }
+
+/* ---------- Vista de Contacto ---------- */
+.contact-wrapper {
+  max-width: 760px;
+}
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+.form-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+}
+.form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.form-field label {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--muted);
+}
+.form-field input,
+.form-field textarea {
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--bg);
+  color: var(--text);
+  font-family: inherit;
+  font-size: 1rem;
+}
+.form-field input:focus,
+.form-field textarea:focus {
+  outline: 2px solid var(--accent);
+}
+.field-error {
+  color: #f87171;
+  font-size: 0.85rem;
+}
+.thanks-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  border-color: var(--accent);
+}
+.testimonial-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 16px;
+}
+.testimonial-quote {
+  font-style: italic;
+}
+.testimonial-author {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.testimonial-author strong {
+  color: var(--text);
+}
+.testimonial-author span {
+  font-size: 0.85rem;
+  color: var(--accent);
+}
