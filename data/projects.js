@@ -1,0 +1,17 @@
+const img = (n) => `https://picsum.photos/seed/kenneth${n}/400/250`;
+const GH = "https://github.com/Kenneth181416";
+
+export const projects = [
+  { id: 1, imagen: "/proyectos/portafolio.svg", titulo: "Portafolio personal en React", categoria: "Web", fecha: "2026-11-01", estado: "En progreso", descripcion: "Portafolio con 5 vistas, filtros, paginación y formulario con validaciones.", tecnologias: "React, JavaScript, CSS", enlace: GH },
+  { id: 2, imagen: "/proyectos/bd-inventario.svg", titulo: "Base de datos de inventario", categoria: "Bases de datos", fecha: "2025-05-10", estado: "Terminado", descripcion: "Modelo relacional con tablas, llaves y consultas en SQL Server.", tecnologias: "SQL Server, SSMS", enlace: GH },
+  { id: 3, imagen: "/proyectos/gestor-tareas.svg", titulo: "Gestor de tareas", categoria: "Web", fecha: "2025-08-15", estado: "Práctica", descripcion: "Aplicación para agregar, completar y eliminar tareas.", tecnologias: "HTML, CSS, JavaScript", enlace: GH },
+  { id: 4, imagen: "/proyectos/landing-cafeteria.svg", titulo: "Landing page de cafetería", categoria: "Web", fecha: "2024-10-20", estado: "Terminado", descripcion: "Página de presentación responsive para un negocio.", tecnologias: "HTML, CSS", enlace: GH },
+  { id: 5, imagen: "/proyectos/calculadora-java.svg", titulo: "Calculadora en Java", categoria: "Java", fecha: "2024-04-12", estado: "Práctica", descripcion: "Calculadora con operaciones básicas y manejo de errores.", tecnologias: "Java", enlace: GH },
+  { id: 6, imagen: "/proyectos/agenda-contactos.svg", titulo: "Agenda de contactos", categoria: "Java", fecha: "2024-06-30", estado: "Práctica", descripcion: "Programa para registrar y buscar contactos usando objetos y listas.", tecnologias: "Java", enlace: GH },
+  { id: 7, imagen: "/proyectos/consultas-sql.svg", titulo: "Consultas SQL para reportes", categoria: "Bases de datos", fecha: "2025-09-05", estado: "Terminado", descripcion: "Conjunto de consultas con JOIN y agrupaciones para generar reportes.", tecnologias: "SQL Server", enlace: GH },
+  { id: 8, imagen: "/proyectos/documentacion.svg", titulo: "Documentación técnica de procesos", categoria: "Documentación", fecha: "2025-11-18", estado: "Terminado", descripcion: "Manuales y documentación de procesos internos de un equipo de consultoría.", tecnologias: "Word, Markdown", enlace: GH },
+  { id: 9, imagen: "/proyectos/formulario.svg", titulo: "Formulario con validaciones", categoria: "Web", fecha: "2025-07-02", estado: "Práctica", descripcion: "Formulario que valida nombre, correo y teléfono con JavaScript.", tecnologias: "HTML, JavaScript", enlace: GH },
+  { id: 10, imagen: "/proyectos/catalogo.svg", titulo: "Catálogo con filtros", categoria: "Web", fecha: "2026-02-14", estado: "Práctica", descripcion: "Catálogo de productos con búsqueda y filtro por categoría.", tecnologias: "JavaScript, CSS", enlace: GH },
+  { id: 11, imagen: "/proyectos/scrum.svg", titulo: "Tablero Scrum académico", categoria: "Documentación", fecha: "2026-03-22", estado: "Terminado", descripcion: "Planeación de un proyecto con historias de usuario y sprints.", tecnologias: "Scrum, Trello", enlace: GH },
+  { id: 12, imagen: "/proyectos/git.svg", titulo: "Control de versiones con Git", categoria: "Herramientas", fecha: "2025-03-08", estado: "Práctica", descripcion: "Ramas, commits y trabajo colaborativo en GitHub.", tecnologias: "Git, GitHub", enlace: GH },
+];
