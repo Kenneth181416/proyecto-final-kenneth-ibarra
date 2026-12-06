@@ -656,3 +656,40 @@ img {
   font-size: 0.85rem;
   color: var(--accent);
 }
+
+/* ---------- Vista de Propuesta de Valor ---------- */
+.value-banner {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+  border-color: var(--primary);
+  margin-bottom: 22px;
+}
+.value-banner h3 {
+  font-size: 1.35rem;
+  color: var(--text);
+  margin-bottom: 0;
+}
+.process-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 18px;
+}
+.process-card h4 {
+  font-size: 1.05rem;
+  color: var(--text);
+  margin: 8px 0 6px;
+}
+.process-step {
+  display: inline-block;
+  font-size: 0.9rem;
+  font-weight: 800;
+  color: var(--accent);
+}
+.value-cta {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-top: 28px;
+}
