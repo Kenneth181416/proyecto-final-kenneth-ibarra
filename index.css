@@ -506,3 +506,82 @@ img {
     animation: none;
   }
 }
+
+/* ---------- Vista de Stack y Estudios ---------- */
+.stack-block {
+  margin-top: 38px;
+}
+.stack-heading {
+  font-size: 1.3rem;
+  color: var(--accent);
+  margin-bottom: 16px;
+}
+.stack-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 18px;
+}
+.stack-card {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+.stack-icon {
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+.stack-card h4,
+.ai-title,
+.timeline-card h4,
+.study-title {
+  font-size: 1.05rem;
+  margin-bottom: 4px;
+  color: var(--text);
+}
+.ai-title {
+  margin-top: 10px;
+}
+
+/* Timeline de experiencia */
+.timeline {
+  position: relative;
+  padding-left: 28px;
+  border-left: 2px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.timeline-item {
+  position: relative;
+}
+.timeline-dot {
+  position: absolute;
+  left: -35px;
+  top: 22px;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--accent);
+  border: 2px solid var(--bg);
+}
+.timeline-date {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--accent);
+}
+.timeline-place {
+  font-weight: 600;
+  color: var(--text);
+  margin-bottom: 6px;
+}
+
+/* Estudios */
+.study-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 10px;
+}
